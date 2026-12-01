@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T12:34:20+00:00",
+ "generatedAt": "2026-12-01T05:18:31+00:00",
  "ok": true,
  "live_items": 650,
  "sites": {
@@ -22,7 +22,7 @@
  "photos": {
   "listings_with_photo": 650,
   "listings_without_photo": 0,
-  "from_product_pages": 9,
+  "from_product_pages": 10,
   "examples_without_photo": []
  },
  "refused_by": {
@@ -682,7 +682,7 @@
    "site": "eearphone",
    "cat": "earphones",
    "url": "https://www.e-earphone.jp/collections/44/products.json?limit=250&page=1",
-   "found": 237,
+   "found": 234,
    "note": ""
   },
   {
@@ -696,7 +696,7 @@
    "site": "eearphone",
    "cat": "earphones",
    "url": "https://www.e-earphone.jp/collections/45/products.json?limit=250&page=1",
-   "found": 250,
+   "found": 249,
    "note": ""
   },
   {
@@ -724,7 +724,7 @@
    "site": "eearphone",
    "cat": "speakers",
    "url": "https://www.e-earphone.jp/collections/51/products.json?limit=250&page=1",
-   "found": 214,
+   "found": 211,
    "note": ""
   },
   {
