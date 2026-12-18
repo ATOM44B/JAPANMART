@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:11:19+00:00",
+ "generatedAt": "2026-12-18T17:04:20+00:00",
  "ok": true,
  "live_items": 650,
  "sites": {
@@ -20,13 +20,13 @@
   }
  },
  "photos": {
-  "listings_with_photo": 462,
-  "listings_without_photo": 188,
-  "from_product_pages": 79,
+  "listings_with_photo": 541,
+  "listings_without_photo": 109,
+  "from_product_pages": 80,
   "examples_without_photo": [
-   "https://komehyo.jp/product/230-001-078-8713/",
-   "https://komehyo.jp/product/230-001-069-1396/",
-   "https://komehyo.jp/product/230-001-063-4898/"
+   "https://komehyo.jp/product/230-000-646-9862/",
+   "https://komehyo.jp/product/230-000-700-3959/",
+   "https://komehyo.jp/product/230-000-999-1964/"
   ]
  },
  "refused_by": {
@@ -35,12 +35,6 @@
    "server": "awselb/2.0",
    "content_type": "text/html",
    "reply_starts_with": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding "
-  },
-  "komehyo.jp": {
-   "status": 404,
-   "server": "Apache",
-   "content_type": "text/html;charset=UTF-8",
-   "reply_starts_with": "<!doctype html> <html lang=\"ja\"> <head prefix=\"og: http://ogp.me/ns# article: http://ogp.me/ns/article#\"> <meta charset=\"UTF-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <meta name=\""
   }
  },
  "queries": [
@@ -734,7 +728,7 @@
    "site": "eearphone",
    "cat": "speakers",
    "url": "https://www.e-earphone.jp/collections/51/products.json?limit=250&page=1",
-   "found": 202,
+   "found": 201,
    "note": ""
   },
   {
@@ -902,7 +896,7 @@
    "site": "komehyo",
    "cat": "camera",
    "url": "https://komehyo.jp/camera/?q=%E3%83%AA%E3%82%B3%E3%83%BC",
-   "found": 10,
+   "found": 11,
    "note": ""
   },
   {
