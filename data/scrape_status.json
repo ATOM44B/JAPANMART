@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:27:13+00:00",
+ "generatedAt": "2026-12-19T02:57:10+00:00",
  "ok": true,
  "live_items": 650,
  "sites": {
@@ -20,14 +20,10 @@
   }
  },
  "photos": {
-  "listings_with_photo": 621,
-  "listings_without_photo": 29,
-  "from_product_pages": 80,
-  "examples_without_photo": [
-   "https://komehyo.jp/product/270-004-407-1216/",
-   "https://komehyo.jp/product/230-000-973-5049/",
-   "https://komehyo.jp/product/230-000-899-6083/"
-  ]
+  "listings_with_photo": 650,
+  "listings_without_photo": 0,
+  "from_product_pages": 30,
+  "examples_without_photo": []
  },
  "refused_by": {
   "netmall.hardoff.co.jp": {
@@ -728,7 +724,7 @@
    "site": "eearphone",
    "cat": "speakers",
    "url": "https://www.e-earphone.jp/collections/51/products.json?limit=250&page=1",
-   "found": 202,
+   "found": 199,
    "note": ""
   },
   {
