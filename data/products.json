@@ -1,7 +1,7 @@
 {
  "source": "live",
- "generated": "2026-12-20",
- "generatedAt": "2026-12-20T18:59:37+00:00",
+ "generated": "2026-12-21",
+ "generatedAt": "2026-12-21T00:01:19+00:00",
  "fx": 0.21167,
  "fxDate": "2026-12-20",
  "counts": {
@@ -363,7 +363,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-811-4128/",
    "mkt": 320000,
-   "mktN": 7,
+   "mktN": 8,
    "comps": []
   },
   {
@@ -530,8 +530,29 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-582-2019/",
-   "mkt": 230000,
-   "mktN": 7,
+   "mkt": 235000,
+   "mktN": 10,
+   "comps": []
+  },
+  {
+   "id": "k2600070192711",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "VAN CLEEF & ARPELS",
+   "model": "リング",
+   "desc": "ヴァンクリーフ&アーペル リング Van Cleef & Arpels",
+   "cond": "A",
+   "jpy": 90000,
+   "kg": 0.1,
+   "sq": "リング",
+   "store": "【新店】KOMEHYO YOKOHAMA",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/f7a/2600070192711_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-019-2711/",
+   "mkt": 235000,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -783,28 +804,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-461-0600/",
    "mkt": 320000,
-   "mktN": 7,
-   "comps": []
-  },
-  {
-   "id": "k2600070192711",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "VAN CLEEF & ARPELS",
-   "model": "値下げ 10％引き リング",
-   "desc": "値下げ 10％引き ヴァンクリーフ&アーペル リング Van Cleef & Arpels",
-   "cond": "A",
-   "jpy": 90000,
-   "kg": 0.1,
-   "sq": "値下げ 10％引き リング",
-   "store": "【新店】KOMEHYO YOKOHAMA",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/f7a/2600070192711_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-007-019-2711/",
-   "mkt": 180000,
-   "mktN": 2,
+   "mktN": 8,
    "comps": []
   },
   {
@@ -1350,7 +1350,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-909-4184/",
    "mkt": 320000,
-   "mktN": 7,
+   "mktN": 8,
    "comps": []
   },
   {
@@ -1690,27 +1690,6 @@
    "comps": []
   },
   {
-   "id": "k2600068741082",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "値下げ 10％引き リュバン",
-   "desc": "値下げ 10％引き シャネル リュバン ドゥ シャネル リング CHANEL",
-   "cond": "A",
-   "jpy": 144000,
-   "kg": 0.1,
-   "sq": "値下げ 10％引き リュバン",
-   "store": "【新店】KOMEHYO OSAKA SHINSAIBASHI",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/908/2600068741082_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-006-874-1082/",
-   "mkt": 189000,
-   "mktN": 2,
-   "comps": []
-  },
-  {
    "id": "k2700044203167",
    "cat": "camera",
    "src": "komehyo",
@@ -1729,6 +1708,48 @@
    "url": "https://komehyo.jp/product/270-004-420-3167/",
    "mkt": 55000,
    "mktN": 136,
+   "comps": []
+  },
+  {
+   "id": "k2300010552857",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "BVLGARI",
+   "model": "リング",
+   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
+   "cond": "A",
+   "jpy": 180000,
+   "kg": 0.1,
+   "sq": "リング",
+   "store": "梅田店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/46b/2300010552857_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-001-055-2857/",
+   "mkt": 235000,
+   "mktN": 10,
+   "comps": []
+  },
+  {
+   "id": "k2300008185852",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "BVLGARI",
+   "model": "リング",
+   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
+   "cond": "A",
+   "jpy": 180000,
+   "kg": 0.1,
+   "sq": "リング",
+   "store": "KOMEHYO SHINJUKU WOMEN",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/d45/2300008185852_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-818-5852/",
+   "mkt": 235000,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -1816,48 +1837,6 @@
    "comps": []
   },
   {
-   "id": "k2300010552857",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "リング",
-   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
-   "cond": "A",
-   "jpy": 180000,
-   "kg": 0.1,
-   "sq": "リング",
-   "store": "梅田店",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/46b/2300010552857_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-001-055-2857/",
-   "mkt": 230000,
-   "mktN": 7,
-   "comps": []
-  },
-  {
-   "id": "k2300008185852",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "リング",
-   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
-   "cond": "A",
-   "jpy": 180000,
-   "kg": 0.1,
-   "sq": "リング",
-   "store": "KOMEHYO SHINJUKU WOMEN",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/d45/2300008185852_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-818-5852/",
-   "mkt": 230000,
-   "mktN": 7,
-   "comps": []
-  },
-  {
    "id": "k2700044685727",
    "cat": "camera",
    "src": "komehyo",
@@ -1879,24 +1858,24 @@
    "comps": []
   },
   {
-   "id": "k2600075069698",
+   "id": "k2600066708469",
    "cat": "ring",
    "src": "komehyo",
    "brand": "TIFFANY",
-   "model": "値下げ 20％引き バンドリング",
-   "desc": "値下げ 20％引き ティファニー バンドリング TIFFANY",
-   "cond": "A",
-   "jpy": 24000,
+   "model": "バンドリング",
+   "desc": "ティファニー バンドリング TIFFANY",
+   "cond": "B",
+   "jpy": 21000,
    "kg": 0.1,
-   "sq": "値下げ 20％引き バンドリング",
+   "sq": "バンドリング",
    "store": "KOMEHYO SHINJUKU",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/f4a/2600075069698_1_b.jpg"
+    "https://img.komehyo.jp/contents/images/goods/631/2600066708469_1_b.jpg"
    ],
    "snap": false,
-   "url": "https://komehyo.jp/product/260-007-506-9698/",
-   "mkt": 30400,
-   "mktN": 5,
+   "url": "https://komehyo.jp/product/260-006-670-8469/",
+   "mkt": 26600,
+   "mktN": 7,
    "comps": []
   },
   {
@@ -2044,27 +2023,6 @@
    "url": "https://komehyo.jp/product/230-001-030-8812/",
    "mkt": 63000,
    "mktN": 6,
-   "comps": []
-  },
-  {
-   "id": "k2300009420945",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "フェディ リング",
-   "desc": "ブルガリ フェディ リング BVLGARI",
-   "cond": "A",
-   "jpy": 120000,
-   "kg": 0.1,
-   "sq": "フェディ リング",
-   "store": "名古屋本館",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/5c3/2300009420945_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-942-0945/",
-   "mkt": 150000,
-   "mktN": 2,
    "comps": []
   },
   {
@@ -2278,6 +2236,48 @@
    "comps": []
   },
   {
+   "id": "k2600080751618",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "BVLGARI",
+   "model": "フェディ リング",
+   "desc": "ブルガリ フェディ リング BVLGARI",
+   "cond": "A",
+   "jpy": 96000,
+   "kg": 0.1,
+   "sq": "フェディ リング",
+   "store": "名古屋本館",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/281/2600080751618_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-008-075-1618/",
+   "mkt": 114000,
+   "mktN": 4,
+   "comps": []
+  },
+  {
+   "id": "k2600077189899",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "マリッジ リング",
+   "desc": "シャネル マリッジ リング CHANEL",
+   "cond": "A",
+   "jpy": 80000,
+   "kg": 0.1,
+   "sq": "マリッジ リング",
+   "store": "KOMEHYO SHINJUKU WOMEN",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/aa4/2600077189899_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-718-9899/",
+   "mkt": 95000,
+   "mktN": 4,
+   "comps": []
+  },
+  {
    "id": "k2300006811098",
    "cat": "ring",
    "src": "komehyo",
@@ -2338,27 +2338,6 @@
    "url": "https://komehyo.jp/product/270-004-388-0017/",
    "mkt": 28075,
    "mktN": 2,
-   "comps": []
-  },
-  {
-   "id": "k2600070434262",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "TIFFANY",
-   "model": "値下げ 20％引き バンドリング",
-   "desc": "値下げ 20％引き ティファニー バンドリング TIFFANY",
-   "cond": "A",
-   "jpy": 26400,
-   "kg": 0.1,
-   "sq": "値下げ 20％引き バンドリング",
-   "store": "KOMEHYO SHINJUKU",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/f0b/2600070434262_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-007-043-4262/",
-   "mkt": 30400,
-   "mktN": 5,
    "comps": []
   },
   {
@@ -2509,27 +2488,6 @@
    "comps": []
   },
   {
-   "id": "k2600066708469",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "TIFFANY",
-   "model": "値下げ 30％引き バンドリング",
-   "desc": "値下げ 30％引き ティファニー バンドリング TIFFANY",
-   "cond": "B",
-   "jpy": 21000,
-   "kg": 0.1,
-   "sq": "値下げ 30％引き バンドリング",
-   "store": "KOMEHYO SHINJUKU",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/631/2600066708469_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-006-670-8469/",
-   "mkt": 23800,
-   "mktN": 2,
-   "comps": []
-  },
-  {
    "id": "k2300009705790",
    "cat": "bag",
    "src": "komehyo",
@@ -2635,24 +2593,45 @@
    "comps": []
   },
   {
-   "id": "k2300006503559",
+   "id": "k2600080219491",
    "cat": "ring",
    "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "マリッジ リング",
-   "desc": "シャネル マリッジ リング CHANEL",
+   "brand": "BVLGARI",
+   "model": "ウェディング リング",
+   "desc": "ブルガリ ウェディング リング BVLGARI",
    "cond": "A",
-   "jpy": 90000,
+   "jpy": 63000,
    "kg": 0.1,
-   "sq": "マリッジ リング",
-   "store": "KOMEHYO SHINJUKU WOMEN",
+   "sq": "ウェディング リング",
+   "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/64d/2300006503559_1_b.jpg"
+    "https://img.komehyo.jp/contents/images/goods/2b9/2600080219491_1_b.jpg"
    ],
    "snap": false,
-   "url": "https://komehyo.jp/product/230-000-650-3559/",
-   "mkt": 100000,
-   "mktN": 3,
+   "url": "https://komehyo.jp/product/260-008-021-9491/",
+   "mkt": 70000,
+   "mktN": 8,
+   "comps": []
+  },
+  {
+   "id": "k2600075069698",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "TIFFANY",
+   "model": "バンドリング",
+   "desc": "ティファニー バンドリング TIFFANY",
+   "cond": "A",
+   "jpy": 24000,
+   "kg": 0.1,
+   "sq": "バンドリング",
+   "store": "KOMEHYO SHINJUKU",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/f4a/2600075069698_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-506-9698/",
+   "mkt": 26600,
+   "mktN": 7,
    "comps": []
   },
   {
@@ -2866,6 +2845,48 @@
    "comps": []
   },
   {
+   "id": "k2300002318751",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "BVLGARI",
+   "model": "フェディ リング",
+   "desc": "ブルガリ フェディ リング BVLGARI",
+   "cond": "A",
+   "jpy": 108000,
+   "kg": 0.1,
+   "sq": "フェディ リング",
+   "store": "【新店】KOMEHYO YOKOHAMA",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/8df/2300002318751_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-231-8751/",
+   "mkt": 114000,
+   "mktN": 4,
+   "comps": []
+  },
+  {
+   "id": "k2300006503559",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "マリッジ リング",
+   "desc": "シャネル マリッジ リング CHANEL",
+   "cond": "A",
+   "jpy": 90000,
+   "kg": 0.1,
+   "sq": "マリッジ リング",
+   "store": "KOMEHYO SHINJUKU WOMEN",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/64d/2300006503559_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-650-3559/",
+   "mkt": 95000,
+   "mktN": 4,
+   "comps": []
+  },
+  {
    "id": "k2300007384737",
    "cat": "ring",
    "src": "komehyo",
@@ -2884,6 +2905,27 @@
    "url": "https://komehyo.jp/product/230-000-738-4737/",
    "mkt": 95000,
    "mktN": 9,
+   "comps": []
+  },
+  {
+   "id": "k2600079324717",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "TIFFANY",
+   "model": "カーブド リング",
+   "desc": "ティファニー カーブド リング TIFFANY",
+   "cond": "A",
+   "jpy": 81000,
+   "kg": 0.1,
+   "sq": "カーブド リング",
+   "store": "神戸三宮店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/2e5/2600079324717_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-932-4717/",
+   "mkt": 85500,
+   "mktN": 2,
    "comps": []
   },
   {
@@ -2992,6 +3034,48 @@
    "comps": []
   },
   {
+   "id": "k2600080746768",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "ボルデュック リング",
+   "desc": "シャネル ボルデュック リング CHANEL",
+   "cond": "A",
+   "jpy": 387000,
+   "kg": 0.1,
+   "sq": "ボルデュック リング",
+   "store": "神戸三宮店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/383/2600080746768_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-008-074-6768/",
+   "mkt": 403500,
+   "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "k2300009345309",
+   "cat": "watch",
+   "src": "komehyo",
+   "brand": "OMEGA",
+   "model": "3513.50",
+   "desc": "新入荷 オメガ スピードマスターデイト 3513.50 SS 自動巻 OMEGA",
+   "cond": "A",
+   "jpy": 360000,
+   "kg": 0.4,
+   "sq": "3513.50",
+   "store": "梅田店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/c05/2300009345309_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-934-5309/",
+   "mkt": 375000,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "k2300010396246",
    "cat": "watch",
    "src": "komehyo",
@@ -3034,6 +3118,48 @@
    "comps": []
   },
   {
+   "id": "k2300010285991",
+   "cat": "watch",
+   "src": "komehyo",
+   "brand": "GRAND SEIKO",
+   "model": "9F62-0AB0/SBGX061",
+   "desc": "【ノーメンテナンス還元価格】セイコー グランドセイコー･クォーツ 9F62-0AB0/SBGX061 SS クォーツ SEIKO",
+   "cond": "B",
+   "jpy": 230000,
+   "kg": 0.4,
+   "sq": "9F62-0AB0/SBGX061",
+   "store": "【新店】KOMEHYO VINTAGE TOKYO Current",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/a18/2300010285991_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-001-028-5991/",
+   "mkt": 235000,
+   "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "k2300009991964",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "BVLGARI",
+   "model": "リング",
+   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
+   "cond": "A",
+   "jpy": 230000,
+   "kg": 0.1,
+   "sq": "リング",
+   "store": "名古屋本館",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/a84/2300009991964_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-999-1964/",
+   "mkt": 235000,
+   "mktN": 10,
+   "comps": []
+  },
+  {
    "id": "k2300010666004",
    "cat": "bag",
    "src": "komehyo",
@@ -3052,6 +3178,27 @@
    "url": "https://komehyo.jp/product/230-001-066-6004/",
    "mkt": 75750,
    "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "k2600070434262",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "TIFFANY",
+   "model": "バンドリング",
+   "desc": "ティファニー バンドリング TIFFANY",
+   "cond": "A",
+   "jpy": 26400,
+   "kg": 0.1,
+   "sq": "バンドリング",
+   "store": "KOMEHYO SHINJUKU",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/f0b/2600070434262_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-043-4262/",
+   "mkt": 26600,
+   "mktN": 7,
    "comps": []
   },
   {
@@ -3475,27 +3622,6 @@
    "comps": []
   },
   {
-   "id": "k2700042893162",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "値下げ 10％引き カメリア",
-   "desc": "値下げ 10％引き シャネル カメリア リング CHANEL",
-   "cond": "A",
-   "jpy": 450000,
-   "kg": 0.1,
-   "sq": "値下げ 10％引き カメリア",
-   "store": "名古屋本館",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/c01/2700042893162_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/270-004-289-3162/",
-   "mkt": 450000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "k2300010333333",
    "cat": "watch",
    "src": "komehyo",
@@ -3596,27 +3722,6 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-055-0679/",
-   "mkt": 420000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2300008069336",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "ボルデュック リング",
-   "desc": "シャネル ボルデュック リング CHANEL",
-   "cond": "A",
-   "jpy": 420000,
-   "kg": 0.1,
-   "sq": "ボルデュック リング",
-   "store": "梅田店",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/92a/2300008069336_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-806-9336/",
    "mkt": 420000,
    "mktN": 1,
    "comps": []
@@ -3727,48 +3832,6 @@
    "comps": []
   },
   {
-   "id": "k2700043524423",
-   "cat": "watch",
-   "src": "komehyo",
-   "brand": "OMEGA",
-   "model": "3513.50",
-   "desc": "オメガ スピードマスターデイト 3513.50 SS 自動巻 OMEGA",
-   "cond": "A",
-   "jpy": 390000,
-   "kg": 0.4,
-   "sq": "3513.50",
-   "store": "【新店】KOMEHYO YOKOHAMA",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/e7c/2700043524423_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/270-004-352-4423/",
-   "mkt": 390000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2600080746768",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "値下げ 10％引き ボルデュック",
-   "desc": "値下げ 10％引き シャネル ボルデュック リング CHANEL",
-   "cond": "A",
-   "jpy": 387000,
-   "kg": 0.1,
-   "sq": "値下げ 10％引き ボルデュック",
-   "store": "神戸三宮店",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/383/2600080746768_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-008-074-6768/",
-   "mkt": 387000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "k2700044367005",
    "cat": "watch",
    "src": "komehyo",
@@ -3869,27 +3932,6 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-081-5938/",
-   "mkt": 360000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2300009087643",
-   "cat": "watch",
-   "src": "komehyo",
-   "brand": "GRAND SEIKO",
-   "model": "9F85-0AC0/SBGP011",
-   "desc": "セイコー グランドセイコー･ヘリテージコレクション 9F85-0AC0/SBGP011 SS クォーツ SEIKO",
-   "cond": "A",
-   "jpy": 360000,
-   "kg": 0.4,
-   "sq": "9F85-0AC0/SBGP011",
-   "store": "KOMEHYO SHIBUYA",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/a22/2300009087643_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-908-7643/",
    "mkt": 360000,
    "mktN": 1,
    "comps": []
@@ -4080,7 +4122,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-660-7035/",
    "mkt": 320000,
-   "mktN": 7,
+   "mktN": 8,
    "comps": []
   },
   {
@@ -4101,7 +4143,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-769-3891/",
    "mkt": 320000,
-   "mktN": 7,
+   "mktN": 8,
    "comps": []
   },
   {
@@ -4714,27 +4756,6 @@
    "comps": []
   },
   {
-   "id": "k2600080250944",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "値下げ 20％引き リング",
-   "desc": "値下げ 20％引き ブルガリ ブルガリブルガリ リング BVLGARI",
-   "cond": "A",
-   "jpy": 240000,
-   "kg": 0.1,
-   "sq": "値下げ 20％引き リング",
-   "store": "KOMEHYO SHINJUKU WOMEN",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/3ee/2600080250944_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/260-008-025-0944/",
-   "mkt": 240000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "k2700042572357",
    "cat": "watch",
    "src": "komehyo",
@@ -4777,6 +4798,27 @@
    "comps": []
   },
   {
+   "id": "k2600079114882",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "リュバン ドゥ リング",
+   "desc": "シャネル リュバン ドゥ シャネル リング CHANEL",
+   "cond": "A",
+   "jpy": 234000,
+   "kg": 0.1,
+   "sq": "リュバン ドゥ リング",
+   "store": "KOMEHYO SHINJUKU WOMEN",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/345/2600079114882_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-007-911-4882/",
+   "mkt": 234000,
+   "mktN": 1,
+   "comps": []
+  },
+  {
    "id": "k2300010977797",
    "cat": "watch",
    "src": "komehyo",
@@ -4793,27 +4835,6 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-097-7797/",
-   "mkt": 230000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2300010285991",
-   "cat": "watch",
-   "src": "komehyo",
-   "brand": "GRAND SEIKO",
-   "model": "9F62-0AB0/SBGX061",
-   "desc": "【ノーメンテナンス還元価格】セイコー グランドセイコー･クォーツ 9F62-0AB0/SBGX061 SS クォーツ SEIKO",
-   "cond": "B",
-   "jpy": 230000,
-   "kg": 0.4,
-   "sq": "9F62-0AB0/SBGX061",
-   "store": "【新店】KOMEHYO VINTAGE TOKYO Current",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/a18/2300010285991_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-001-028-5991/",
    "mkt": 230000,
    "mktN": 1,
    "comps": []
@@ -4924,27 +4945,6 @@
    "comps": []
   },
   {
-   "id": "k2300009991964",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "リング",
-   "desc": "ブルガリ ブルガリブルガリ リング BVLGARI",
-   "cond": "A",
-   "jpy": 230000,
-   "kg": 0.1,
-   "sq": "リング",
-   "store": "名古屋本館",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/a84/2300009991964_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-999-1964/",
-   "mkt": 230000,
-   "mktN": 7,
-   "comps": []
-  },
-  {
    "id": "k2460004700326",
    "cat": "ring",
    "src": "komehyo",
@@ -4955,7 +4955,7 @@
    "jpy": 230000,
    "kg": 0.1,
    "sq": "トゥボガス リング",
-   "store": "名駅店",
+   "store": "KOMEHYO SHINJUKU WOMEN",
    "imgs": [
     "https://img.komehyo.jp/contents/images/goods/5c5/2460004700326_1_b.jpg"
    ],
@@ -6289,6 +6289,27 @@
    "comps": []
   },
   {
+   "id": "k2600068741082",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "値下げ 10％引き リュバン",
+   "desc": "値下げ 10％引き シャネル リュバン ドゥ シャネル リング CHANEL",
+   "cond": "A",
+   "jpy": 144000,
+   "kg": 0.1,
+   "sq": "値下げ 10％引き リュバン",
+   "store": "【新店】KOMEHYO OSAKA SHINSAIBASHI",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/908/2600068741082_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/260-006-874-1082/",
+   "mkt": 144000,
+   "mktN": 1,
+   "comps": []
+  },
+  {
    "id": "k2700043867384",
    "cat": "watch",
    "src": "komehyo",
@@ -6348,27 +6369,6 @@
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-155-0691/",
    "mkt": 141900,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2300010751328",
-   "cat": "watch",
-   "src": "komehyo",
-   "brand": "OMEGA",
-   "model": "1502.30",
-   "desc": "【ノーメンテナンス還元価格】オメガ コンステレーション 1502.30 SS 自動巻 OMEGA",
-   "cond": "B",
-   "jpy": 140000,
-   "kg": 0.4,
-   "sq": "1502.30",
-   "store": "KOMEHYO SHINJUKU",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/4b9/2300010751328_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-001-075-1328/",
-   "mkt": 140000,
    "mktN": 1,
    "comps": []
   },
@@ -6503,12 +6503,12 @@
    "cat": "ring",
    "src": "komehyo",
    "brand": "TIFFANY",
-   "model": "0.20CT",
-   "desc": "値下げ 10％引き ティファニー ティファニー トゥルー リング 0.20CT G VS2 TIFFANY",
+   "model": "ティファニー",
+   "desc": "ティファニー",
    "cond": "A",
    "jpy": 135000,
    "kg": 0.1,
-   "sq": "0.20CT",
+   "sq": "ティファニー",
    "store": "名古屋本館",
    "imgs": [
     "https://img.komehyo.jp/contents/images/goods/930/2300002442692_1_b.jpg"
@@ -7066,27 +7066,6 @@
    "comps": []
   },
   {
-   "id": "k2300002318751",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "BVLGARI",
-   "model": "値下げ 10％引き フェディ",
-   "desc": "値下げ 10％引き ブルガリ フェディ リング BVLGARI",
-   "cond": "A",
-   "jpy": 108000,
-   "kg": 0.1,
-   "sq": "値下げ 10％引き フェディ",
-   "store": "【新店】KOMEHYO YOKOHAMA",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/8df/2300002318751_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-231-8751/",
-   "mkt": 108000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "k2600083976711",
    "cat": "bag",
    "src": "komehyo",
@@ -7339,24 +7318,45 @@
    "comps": []
   },
   {
-   "id": "k2300009076432",
+   "id": "k2300010300236",
    "cat": "ring",
    "src": "komehyo",
    "brand": "CHANEL",
-   "model": "マリッジ リング",
-   "desc": "シャネル マリッジ リング CHANEL",
+   "model": "新入荷 マリッジ リング",
+   "desc": "新入荷 シャネル マリッジ リング CHANEL",
    "cond": "A",
    "jpy": 100000,
    "kg": 0.1,
-   "sq": "マリッジ リング",
-   "store": "名古屋本館",
+   "sq": "新入荷 マリッジ リング",
+   "store": "KOMEHYO SHINJUKU WOMEN",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/fa1/2300009076432_1_b.jpg"
+    "https://img.komehyo.jp/contents/images/goods/592/2300010300236_1_b.jpg"
    ],
    "snap": false,
-   "url": "https://komehyo.jp/product/230-000-907-6432/",
+   "url": "https://komehyo.jp/product/230-001-030-0236/",
    "mkt": 100000,
-   "mktN": 3,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "k2300009188807",
+   "cat": "ring",
+   "src": "komehyo",
+   "brand": "VAN CLEEF & ARPELS",
+   "model": "PT950",
+   "desc": "ヴァンクリーフ&アーペル PT950 リング Van Cleef & Arpels",
+   "cond": "A",
+   "jpy": 100000,
+   "kg": 0.1,
+   "sq": "PT950",
+   "store": "名古屋本館",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/877/2300009188807_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-918-8807/",
+   "mkt": 100000,
+   "mktN": 5,
    "comps": []
   },
   {
