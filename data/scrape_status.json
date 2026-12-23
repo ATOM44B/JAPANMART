@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T20:37:38+00:00",
+ "generatedAt": "2026-12-23T00:55:16+00:00",
  "ok": true,
- "live_items": 300,
+ "live_items": 650,
  "sites": {
   "netmall": {
    "items": 0,
@@ -9,9 +9,9 @@
    "failed": 3
   },
   "komehyo": {
-   "items": 0,
-   "ok": 0,
-   "failed": 3
+   "items": 350,
+   "ok": 27,
+   "failed": 0
   },
   "eearphone": {
    "items": 300,
@@ -20,10 +20,14 @@
   }
  },
  "photos": {
-  "listings_with_photo": 300,
-  "listings_without_photo": 0,
-  "from_product_pages": 0,
-  "examples_without_photo": []
+  "listings_with_photo": 462,
+  "listings_without_photo": 188,
+  "from_product_pages": 80,
+  "examples_without_photo": [
+   "https://komehyo.jp/product/230-001-080-1931/",
+   "https://komehyo.jp/product/230-000-357-6525/",
+   "https://komehyo.jp/product/230-000-779-6363/"
+  ]
  },
  "refused_by": {
   "netmall.hardoff.co.jp": {
@@ -31,12 +35,6 @@
    "server": "awselb/2.0",
    "content_type": "text/html",
    "reply_starts_with": "<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> </body> </html> <!-- a padding to disable MSIE and Chrome friendly error page --> <!-- a padding "
-  },
-  "komehyo.jp": {
-   "status": 503,
-   "server": "Apache",
-   "content_type": "text/html",
-   "reply_starts_with": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta name=\"description\" content=\"\"> <meta name=\"format-detection\" content=\"telephone=no, address=no, email=no\"> <meta n"
   }
  },
  "queries": [
@@ -688,7 +686,7 @@
    "site": "eearphone",
    "cat": "earphones",
    "url": "https://www.e-earphone.jp/collections/44/products.json?limit=250&page=1",
-   "found": 204,
+   "found": 202,
    "note": ""
   },
   {
@@ -730,198 +728,198 @@
    "site": "eearphone",
    "cat": "speakers",
    "url": "https://www.e-earphone.jp/collections/51/products.json?limit=250&page=1",
-   "found": 200,
+   "found": 199,
    "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
    "url": "https://komehyo.jp/watch-mens/?q=%E3%82%BB%E3%82%A4%E3%82%B3%E3%83%BC",
-   "found": 0,
-   "note": "HTTP 503"
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
    "url": "https://komehyo.jp/watch-mens/?q=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BB%E3%82%A4%E3%82%B3%E3%83%BC",
-   "found": 0,
-   "note": "HTTP 503"
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
    "url": "https://komehyo.jp/watch-mens/?q=%E3%82%AA%E3%83%A1%E3%82%AC",
-   "found": 0,
-   "note": "HTTP 503"
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/watch-mens/?q=%E3%82%BF%E3%82%B0%E3%83%BB%E3%83%9B%E3%82%A4%E3%83%A4%E3%83%BC",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/watch-mens/?q=%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A8",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/watch-mens/?q=%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "watch",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/watch-ladies/?q=%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A8",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%82%B7%E3%83%A3%E3%83%8D%E3%83%AB",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%83%AB%E3%82%A4%E3%83%BB%E3%83%B4%E3%82%A3%E3%83%88%E3%83%B3",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%82%B0%E3%83%83%E3%83%81",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%83%97%E3%83%A9%E3%83%80",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%82%BB%E3%83%AA%E3%83%BC%E3%83%8C",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "bag",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandbag/?q=%E3%83%95%E3%82%A7%E3%83%B3%E3%83%87%E3%82%A3",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "ring",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandjewelry_ring/?q=%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A8",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "ring",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandjewelry_ring/?q=%E3%83%86%E3%82%A3%E3%83%95%E3%82%A1%E3%83%8B%E3%83%BC",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "ring",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandjewelry_ring/?q=%E3%83%96%E3%83%AB%E3%82%AC%E3%83%AA",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "ring",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandjewelry_ring/?q=%E3%82%B7%E3%83%A3%E3%83%8D%E3%83%AB",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "ring",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/brandjewelry_ring/?q=%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%95",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%83%A9%E3%82%A4%E3%82%AB",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%82%AD%E3%83%A4%E3%83%8E%E3%83%B3",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%83%8B%E3%82%B3%E3%83%B3",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%82%BD%E3%83%8B%E3%83%BC",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E5%AF%8C%E5%A3%AB%E3%83%95%E3%82%A4%E3%83%AB%E3%83%A0",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "camera",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%83%AA%E3%82%B3%E3%83%BC",
+   "found": 15,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "lens",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%82%AD%E3%83%A4%E3%83%8E%E3%83%B3%20%E3%83%AC%E3%83%B3%E3%82%BA",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "lens",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%83%8B%E3%82%B3%E3%83%B3%20%E3%83%AC%E3%83%B3%E3%82%BA",
+   "found": 50,
+   "note": ""
   },
   {
    "site": "komehyo",
    "cat": "lens",
-   "url": "",
-   "found": 0,
-   "note": "skipped: this site refused the first 3 requests"
+   "url": "https://komehyo.jp/camera/?q=%E3%82%BD%E3%83%8B%E3%83%BC%20%E3%83%AC%E3%83%B3%E3%82%BA",
+   "found": 50,
+   "note": ""
   }
  ],
- "message": "Wrote 300 listings."
+ "message": "Wrote 650 listings."
 }
