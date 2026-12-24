@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T18:24:32+00:00",
+ "generatedAt": "2026-12-24T01:01:12+00:00",
  "ok": true,
  "live_items": 650,
  "sites": {
@@ -20,14 +20,10 @@
   }
  },
  "photos": {
-  "listings_with_photo": 620,
-  "listings_without_photo": 30,
-  "from_product_pages": 80,
-  "examples_without_photo": [
-   "https://komehyo.jp/product/230-000-941-4944/",
-   "https://komehyo.jp/product/270-004-454-9821/",
-   "https://komehyo.jp/product/230-000-776-4386/"
-  ]
+  "listings_with_photo": 650,
+  "listings_without_photo": 0,
+  "from_product_pages": 38,
+  "examples_without_photo": []
  },
  "refused_by": {
   "netmall.hardoff.co.jp": {
