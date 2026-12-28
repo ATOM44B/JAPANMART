@@ -1,9 +1,9 @@
 {
  "source": "live",
- "generated": "2026-12-27",
- "generatedAt": "2026-12-27T19:17:43+00:00",
- "fx": 0.20965,
- "fxDate": "2026-12-27",
+ "generated": "2026-12-28",
+ "generatedAt": "2026-12-28T00:24:17+00:00",
+ "fx": 0.21003,
+ "fxDate": "2026-12-28",
  "counts": {
   "live": 650,
   "seed": 0
@@ -909,7 +909,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-030-8829/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1182,7 +1182,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-449-2110/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1434,7 +1434,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-009-3084/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1455,7 +1455,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-882-5819/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1476,7 +1476,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-910-7020/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1497,7 +1497,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-412-1553/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -1518,7 +1518,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/260-008-385-6785/",
    "mkt": 70000,
-   "mktN": 16,
+   "mktN": 17,
    "comps": []
   },
   {
@@ -2488,6 +2488,48 @@
    "comps": []
   },
   {
+   "id": "k2300009611671",
+   "cat": "bag",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "MINI AS3980",
+   "desc": "値下げ シャネル シャネル22 ライン MINI AS3980 バッグ CHANEL",
+   "cond": "A",
+   "jpy": 400000,
+   "kg": 1.2,
+   "sq": "MINI AS3980",
+   "store": "心斎橋店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/3d3/2300009611671_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-961-1671/",
+   "mkt": 450000,
+   "mktN": 5,
+   "comps": []
+  },
+  {
+   "id": "k2460004646136",
+   "cat": "bag",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "MINI AS3980",
+   "desc": "値下げ シャネル シャネル22 ライン MINI AS3980 バッグ CHANEL",
+   "cond": "A",
+   "jpy": 400000,
+   "kg": 1.2,
+   "sq": "MINI AS3980",
+   "store": "KOMEHYO SHIBUYA",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/6f6/2460004646136_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/246-000-464-6136/",
+   "mkt": 450000,
+   "mktN": 5,
+   "comps": []
+  },
+  {
    "id": "k2300009348782",
    "cat": "bag",
    "src": "komehyo",
@@ -2983,7 +3025,6 @@
    "sq": "Ｌ４５ｍｍ Ｆ２．８ＤＧ ＤＮ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/c42/2700044083110_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/0ec/2700044083110s.jpg"
    ],
    "snap": false,
@@ -3005,7 +3046,6 @@
    "sq": "Ｌ４５ｍｍ Ｆ２．８ＤＧ ＤＮ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/d89/2700044083233_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/fcd/2700044083233s.jpg"
    ],
    "snap": false,
@@ -3027,7 +3067,6 @@
    "sq": "３５ｍｍ Ｆ１．４ＤＧ ＨＳＭ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/214/2700044061354_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/532/2700044061354s.jpg"
    ],
    "snap": false,
@@ -3049,7 +3088,6 @@
    "sq": "Ｅ ７０ｍｍ Ｆ２．８ＤＧ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/836/2700044689213_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/df5/2700044689213s.jpg"
    ],
    "snap": false,
@@ -3071,7 +3109,6 @@
    "sq": "Ｅ ７０ｍｍ Ｆ２．８ＤＧ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/765/2600075323042_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/a2e/2600075323042s.jpg"
    ],
    "snap": false,
@@ -3093,7 +3130,6 @@
    "sq": "ＸＦ２３ｍｍ Ｆ１．４Ｒ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/aed/2600075330941_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/dac/2600075330941s.jpg"
    ],
    "snap": false,
@@ -3115,7 +3151,6 @@
    "sq": "ＸＦ２３ｍｍ Ｆ１．４Ｒ",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/a40/2600075324858_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/9aa/2600075324858s.jpg"
    ],
    "snap": false,
@@ -3583,11 +3618,32 @@
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-322-8598/",
    "mkt": 450000,
-   "mktN": 3,
+   "mktN": 5,
    "comps": []
   },
   {
-   "id": "k2300009611671",
+   "id": "k2300008758865",
+   "cat": "bag",
+   "src": "komehyo",
+   "brand": "CHANEL",
+   "model": "MINI AS3980",
+   "desc": "値下げ 10％引き シャネル シャネル22 ライン MINI AS3980 バッグ CHANEL",
+   "cond": "A",
+   "jpy": 450000,
+   "kg": 1.2,
+   "sq": "MINI AS3980",
+   "store": "KOMEHYO SHINJUKU WOMEN",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/c86/2300008758865_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/230-000-875-8865/",
+   "mkt": 450000,
+   "mktN": 5,
+   "comps": []
+  },
+  {
+   "id": "k2300009214070",
    "cat": "bag",
    "src": "komehyo",
    "brand": "CHANEL",
@@ -3599,33 +3655,12 @@
    "sq": "MINI AS3980",
    "store": "心斎橋店",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/3d3/2300009611671_1_b.jpg"
+    "https://img.komehyo.jp/contents/images/goods/65d/2300009214070_1_b.jpg"
    ],
    "snap": false,
-   "url": "https://komehyo.jp/product/230-000-961-1671/",
+   "url": "https://komehyo.jp/product/230-000-921-4070/",
    "mkt": 450000,
-   "mktN": 3,
-   "comps": []
-  },
-  {
-   "id": "k2460004646136",
-   "cat": "bag",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "MINI AS3980",
-   "desc": "シャネル シャネル22 ライン MINI AS3980 バッグ CHANEL",
-   "cond": "A",
-   "jpy": 450000,
-   "kg": 1.2,
-   "sq": "MINI AS3980",
-   "store": "KOMEHYO SHIBUYA",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/6f6/2460004646136_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/246-000-464-6136/",
-   "mkt": 450000,
-   "mktN": 3,
+   "mktN": 5,
    "comps": []
   },
   {
@@ -4170,6 +4205,27 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-460-8801/",
+   "mkt": 300000,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "k2700043519450",
+   "cat": "watch",
+   "src": "komehyo",
+   "brand": "OMEGA",
+   "model": "2561.80",
+   "desc": "オメガ シーマスタープロ 2561.80 SS クォーツ OMEGA",
+   "cond": "A",
+   "jpy": 300000,
+   "kg": 0.4,
+   "sq": "2561.80",
+   "store": "名駅店",
+   "imgs": [
+    "https://img.komehyo.jp/contents/images/goods/0d5/2700043519450_1_b.jpg"
+   ],
+   "snap": false,
+   "url": "https://komehyo.jp/product/270-004-351-9450/",
    "mkt": 300000,
    "mktN": 1,
    "comps": []
@@ -5283,27 +5339,6 @@
    ],
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-391-3975/",
-   "mkt": 200000,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "k2300010293156",
-   "cat": "watch",
-   "src": "komehyo",
-   "brand": "タグ・ホイヤー",
-   "model": "CV2010.BA0786",
-   "desc": "【ノーメンテナンス還元価格】タグ･ホイヤー カレラタキメータクロノグラフ CV2010.BA0786 SS 自動巻 TAG Heuer",
-   "cond": "B",
-   "jpy": 200000,
-   "kg": 0.4,
-   "sq": "CV2010.BA0786",
-   "store": "【新店】KOMEHYO VINTAGE TOKYO Current",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/315/2300010293156_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-001-029-3156/",
    "mkt": 200000,
    "mktN": 1,
    "comps": []
@@ -7326,48 +7361,6 @@
    "comps": []
   },
   {
-   "id": "k2300009076432",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "マリッジ リング",
-   "desc": "シャネル マリッジ リング CHANEL",
-   "cond": "A",
-   "jpy": 100000,
-   "kg": 0.1,
-   "sq": "マリッジ リング",
-   "store": "名古屋本館",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/fa1/2300009076432_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-000-907-6432/",
-   "mkt": 100000,
-   "mktN": 4,
-   "comps": []
-  },
-  {
-   "id": "k2300010300236",
-   "cat": "ring",
-   "src": "komehyo",
-   "brand": "CHANEL",
-   "model": "マリッジ リング",
-   "desc": "シャネル マリッジ リング CHANEL",
-   "cond": "A",
-   "jpy": 100000,
-   "kg": 0.1,
-   "sq": "マリッジ リング",
-   "store": "KOMEHYO SHINJUKU WOMEN",
-   "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/592/2300010300236_1_b.jpg"
-   ],
-   "snap": false,
-   "url": "https://komehyo.jp/product/230-001-030-0236/",
-   "mkt": 100000,
-   "mktN": 4,
-   "comps": []
-  },
-  {
    "id": "e15413931966705",
    "cat": "earphones",
    "src": "eearphone",
@@ -7389,30 +7382,6 @@
    "url": "https://www.e-earphone.jp/products/815529",
    "mkt": 15200,
    "mktN": 11,
-   "comps": []
-  },
-  {
-   "id": "e15435781079281",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "SENNHEISER",
-   "model": "MOMENTUM True Wireless",
-   "desc": "MOMENTUM True Wireless 4 ブラックコッパ―（Amazon限定カラー）",
-   "cond": "",
-   "jpy": 17480,
-   "kg": 0.5,
-   "sq": "MOMENTUM True Wireless",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451333.jpg?v=1798175242&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451334.jpg?v=1798175242&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451335.jpg?v=1798175242&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451336.jpg?v=1798175242&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/817121",
-   "mkt": 25190,
-   "mktN": 2,
    "comps": []
   },
   {
@@ -7829,30 +7798,6 @@
    "url": "https://www.e-earphone.jp/products/816602",
    "mkt": 16625,
    "mktN": 31,
-   "comps": []
-  },
-  {
-   "id": "e15393992835313",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "SENNHEISER",
-   "model": "HD 620S",
-   "desc": "HD 620S",
-   "cond": "",
-   "jpy": 26600,
-   "kg": 0.5,
-   "sq": "HD 620S",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441877.jpg?v=1797647771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441878.jpg?v=1797647771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441879.jpg?v=1797647771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441880.jpg?v=1797647771&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/813648",
-   "mkt": 30780,
-   "mktN": 3,
    "comps": []
   },
   {
@@ -8631,6 +8576,30 @@
    "comps": []
   },
   {
+   "id": "e15393992835313",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "SENNHEISER",
+   "model": "HD 620S",
+   "desc": "HD 620S",
+   "cond": "",
+   "jpy": 26600,
+   "kg": 0.5,
+   "sq": "HD 620S",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441877.jpg?v=1797647771&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441878.jpg?v=1797647771&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441879.jpg?v=1797647771&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041692_3441880.jpg?v=1797647771&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/813648",
+   "mkt": 28690,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "e15362822373617",
    "cat": "earphones",
    "src": "eearphone",
@@ -9375,30 +9344,6 @@
    "comps": []
   },
   {
-   "id": "e15413596848369",
-   "cat": "player",
-   "src": "eearphone",
-   "brand": "FIIO",
-   "model": "Snowsky DISC Black",
-   "desc": "Snowsky DISC Black",
-   "cond": "",
-   "jpy": 13490,
-   "kg": 0.4,
-   "sq": "Snowsky DISC Black",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043586_3444453.jpg?v=1797761709&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043586_3444454.jpg?v=1797761709&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043586_3444455.jpg?v=1797761709&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043586_3444456.jpg?v=1797761709&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/815486",
-   "mkt": 14012,
-   "mktN": 2,
-   "comps": []
-  },
-  {
    "id": "e9594069188849",
    "cat": "earphones",
    "src": "eearphone",
@@ -9540,30 +9485,6 @@
    "url": "https://www.e-earphone.jp/products/803282",
    "mkt": 16625,
    "mktN": 31,
-   "comps": []
-  },
-  {
-   "id": "e15406809252081",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "AFUL",
-   "model": "Performer 5+2",
-   "desc": "Performer 5+2 (Performer7)",
-   "cond": "",
-   "jpy": 22135,
-   "kg": 0.5,
-   "sq": "Performer 5+2",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043144_3453030.jpg?v=1798257488&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043144_3453031.jpg?v=1798257488&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043144_3453032.jpg?v=1798257488&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043144_3453033.jpg?v=1798257488&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/815045",
-   "mkt": 22895,
-   "mktN": 2,
    "comps": []
   },
   {
@@ -10188,6 +10109,30 @@
    "url": "https://www.e-earphone.jp/products/817640",
    "mkt": 27930,
    "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "e15435781079281",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "SENNHEISER",
+   "model": "MOMENTUM True Wireless",
+   "desc": "MOMENTUM True Wireless 4 ブラックコッパ―（Amazon限定カラー）",
+   "cond": "",
+   "jpy": 17480,
+   "kg": 0.5,
+   "sq": "MOMENTUM True Wireless",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451333.jpg?v=1798175242&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451334.jpg?v=1798175242&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451335.jpg?v=1798175242&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045227_3451336.jpg?v=1798175242&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/817121",
+   "mkt": 17765,
+   "mktN": 3,
    "comps": []
   },
   {
@@ -10935,6 +10880,30 @@
    "comps": []
   },
   {
+   "id": "e15419024867569",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "水月雨 (MOONDROP)",
+   "model": "流星 - Meteor",
+   "desc": "流星 - Meteor",
+   "cond": "",
+   "jpy": 58235,
+   "kg": 0.5,
+   "sq": "流星 - Meteor",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044159_3449453.jpg?v=1798078201&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044159_3449454.jpg?v=1798078201&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044159_3449455.jpg?v=1798078201&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044159_3449456.jpg?v=1798078201&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/816058",
+   "mkt": 58425,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "e15417294684401",
    "cat": "earphones",
    "src": "eearphone",
@@ -10955,6 +10924,30 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/815782",
    "mkt": 56002,
+   "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "e15366855885041",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "JBL",
+   "model": "TOUR ONE M3",
+   "desc": "TOUR ONE M3 BLUE",
+   "cond": "",
+   "jpy": 20710,
+   "kg": 0.5,
+   "sq": "TOUR ONE M3",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039226_3436308.jpg?v=1797301151&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039226_3436309.jpg?v=1797301151&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039226_3436310.jpg?v=1797301151&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039226_3436311.jpg?v=1797301151&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/811195",
+   "mkt": 20757,
    "mktN": 2,
    "comps": []
   },
@@ -11703,30 +11696,6 @@
    "comps": []
   },
   {
-   "id": "e15405356351729",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "AUDEZE",
-   "model": "LCD-2",
-   "desc": "LCD-2 OPEN-BACK HP",
-   "cond": "",
-   "jpy": 117040,
-   "kg": 0.5,
-   "sq": "LCD-2",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042912_3442008.jpg?v=1797650352&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042912_3442009.jpg?v=1797650352&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042912_3442010.jpg?v=1797650352&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042912_3442011.jpg?v=1797650352&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/814828",
-   "mkt": 117040,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "e15436340068593",
    "cat": "earphones",
    "src": "eearphone",
@@ -12279,30 +12248,6 @@
    "comps": []
   },
   {
-   "id": "e15364482269425",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "ULTRASONE",
-   "model": "Edition 8 EX",
-   "desc": "Edition 8 EX",
-   "cond": "",
-   "jpy": 67545,
-   "kg": 0.5,
-   "sq": "Edition 8 EX",
-   "store": "日本橋",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1038541_3437433.jpg?v=1797389476&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1038541_3437434.jpg?v=1797389476&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1038541_3437435.jpg?v=1797389476&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1038541_3437436.jpg?v=1797389476&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/810512",
-   "mkt": 67545,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "e15333067456753",
    "cat": "player",
    "src": "eearphone",
@@ -12423,6 +12368,30 @@
    "comps": []
   },
   {
+   "id": "e15418456375537",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "THIEAUDIO",
+   "model": "Oracle MKIII",
+   "desc": "Oracle MKIII",
+   "cond": "",
+   "jpy": 61940,
+   "kg": 0.5,
+   "sq": "Oracle MKIII",
+   "store": "日本橋",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044065_3448969.jpg?v=1798023370&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044065_3448970.jpg?v=1798023370&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044065_3448971.jpg?v=1798023370&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1044065_3448972.jpg?v=1798023370&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/815965",
+   "mkt": 61940,
+   "mktN": 1,
+   "comps": []
+  },
+  {
    "id": "e15445987328241",
    "cat": "earphones",
    "src": "eearphone",
@@ -12519,30 +12488,6 @@
    "comps": []
   },
   {
-   "id": "e15438813692145",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "水月雨 (MOONDROP)",
-   "model": "流星 - Meteor",
-   "desc": "流星 - Meteor",
-   "cond": "",
-   "jpy": 58615,
-   "kg": 0.5,
-   "sq": "流星 - Meteor",
-   "store": "名古屋",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045630_3451791.jpg?v=1798181288&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045630_3451792.jpg?v=1798181288&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045630_3451793.jpg?v=1798181288&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1045630_3451794.jpg?v=1798181288&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/817519",
-   "mkt": 58615,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "e9586728108273",
    "cat": "speakers",
    "src": "eearphone",
@@ -12615,6 +12560,30 @@
    "comps": []
   },
   {
+   "id": "e15368524333297",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "須山補聴器",
+   "model": "FitEar Parterre",
+   "desc": "FitEar Parterre（FItEar cable 007仕様）",
+   "cond": "",
+   "jpy": 54625,
+   "kg": 0.5,
+   "sq": "FitEar Parterre",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039673_3448933.jpg?v=1798022767&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039673_3448934.jpg?v=1798022767&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039673_3448935.jpg?v=1798022767&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1039673_3448936.jpg?v=1798022767&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/811632",
+   "mkt": 54625,
+   "mktN": 1,
+   "comps": []
+  },
+  {
    "id": "e15440364732657",
    "cat": "earphones",
    "src": "eearphone",
@@ -12683,30 +12652,6 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/816546",
    "mkt": 51965,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "e15411274547441",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "AUDEZE",
-   "model": "MM-100",
-   "desc": "MM-100",
-   "cond": "",
-   "jpy": 51205,
-   "kg": 0.5,
-   "sq": "MM-100",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043389_3450250.jpg?v=1798099262&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043389_3450251.jpg?v=1798099262&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043389_3450252.jpg?v=1798099262&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1043389_3450253.jpg?v=1798099262&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/815291",
-   "mkt": 51205,
    "mktN": 1,
    "comps": []
   },
@@ -12995,30 +12940,6 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/801064",
    "mkt": 45980,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "e15331534242033",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "DUNU-TOPSOUND",
-   "model": "DK3001",
-   "desc": "DK3001 BD",
-   "cond": "",
-   "jpy": 45790,
-   "kg": 0.5,
-   "sq": "DK3001",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1032420_3452498.jpg?v=1798250229&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1032420_3452499.jpg?v=1798250229&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1032420_3452500.jpg?v=1798250229&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1032420_3452501.jpg?v=1798250229&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/804519",
-   "mkt": 45790,
    "mktN": 1,
    "comps": []
   },
@@ -13836,30 +13757,6 @@
    "comps": []
   },
   {
-   "id": "e15357040689393",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "SENNHEISER",
-   "model": "HD 620S",
-   "desc": "HD 620S",
-   "cond": "",
-   "jpy": 30780,
-   "kg": 0.5,
-   "sq": "HD 620S",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037827_3443350.jpg?v=1797737801&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037827_3443351.jpg?v=1797737801&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037827_3443352.jpg?v=1797737801&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037827_3443353.jpg?v=1797737801&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/809805",
-   "mkt": 30780,
-   "mktN": 3,
-   "comps": []
-  },
-  {
    "id": "e15311697346801",
    "cat": "earphones",
    "src": "eearphone",
@@ -14000,30 +13897,6 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/803235",
    "mkt": 29355,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "e15390003822833",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "DUNU-TOPSOUND",
-   "model": "DaVinci",
-   "desc": "DaVinci",
-   "cond": "",
-   "jpy": 28975,
-   "kg": 0.5,
-   "sq": "DaVinci",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041252_3450527.jpg?v=1798103308&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041252_3450528.jpg?v=1798103308&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041252_3450529.jpg?v=1798103308&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041252_3450530.jpg?v=1798103308&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/813210",
-   "mkt": 28975,
    "mktN": 1,
    "comps": []
   },
@@ -14576,6 +14449,126 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/800552",
    "mkt": 26885,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "e15399217561841",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "SENDY AUDIO",
+   "model": "AIVA",
+   "desc": "AIVA",
+   "cond": "",
+   "jpy": 26600,
+   "kg": 0.5,
+   "sq": "AIVA",
+   "store": "日本橋",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042202_3447827.jpg?v=1797998473&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042202_3447828.jpg?v=1797998473&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042202_3447829.jpg?v=1797998473&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042202_3447830.jpg?v=1797998473&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/814150",
+   "mkt": 26600,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "e15383001989361",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "BANG & OLUFSEN",
+   "model": "BEOPLAY PORTAL",
+   "desc": "BEOPLAY PORTAL",
+   "cond": "",
+   "jpy": 26505,
+   "kg": 0.5,
+   "sq": "BEOPLAY PORTAL",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1040693_3443981.jpg?v=1797753433&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1040693_3443982.jpg?v=1797753433&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1040693_3443983.jpg?v=1797753434&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1040693_3443984.jpg?v=1797753434&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/812643",
+   "mkt": 26505,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "e15359374721265",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "Acoustune",
+   "model": "HS1657CU",
+   "desc": "HS1657CU Mat Black&Gold",
+   "cond": "",
+   "jpy": 26410,
+   "kg": 0.5,
+   "sq": "HS1657CU",
+   "store": "日本橋",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037904_3451517.jpg?v=1798172829&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037904_3451518.jpg?v=1798172829&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037904_3451519.jpg?v=1798172829&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037904_3451520.jpg?v=1798172829&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/809887",
+   "mkt": 26410,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "e9528000512241",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "カナルワークス",
+   "model": "CW-U02aBT2",
+   "desc": "CW-U02aBT2",
+   "cond": "",
+   "jpy": 26315,
+   "kg": 0.5,
+   "sq": "CW-U02aBT2",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/939535_2929770.jpg?v=1775099113&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/939535_2929771.jpg?v=1775099113&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/939535_2929772.jpg?v=1775099114&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/939535_2929773.jpg?v=1775099114&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/713441",
+   "mkt": 26315,
+   "mktN": 1,
+   "comps": []
+  },
+  {
+   "id": "e15399705411825",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "Apple",
+   "model": "MFHP4J/A",
+   "desc": "AirPods Pro 3 MFHP4J/A",
+   "cond": "",
+   "jpy": 26220,
+   "kg": 0.5,
+   "sq": "MFHP4J/A",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042256_3438523.jpg?v=1797419589&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042256_3438524.jpg?v=1797419589&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042256_3438525.jpg?v=1797419589&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1042256_3438526.jpg?v=1797419589&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/814191",
+   "mkt": 26220,
    "mktN": 1,
    "comps": []
   }
