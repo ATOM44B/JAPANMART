@@ -1,9 +1,9 @@
 {
  "source": "live",
- "generated": "2027-01-01",
- "generatedAt": "2027-01-01T19:12:13+00:00",
- "fx": 0.20939,
- "fxDate": "2027-01-01",
+ "generated": "2027-01-02",
+ "generatedAt": "2027-01-02T01:46:23+00:00",
+ "fx": 0.20943,
+ "fxDate": "2027-01-02",
  "counts": {
   "live": 650,
   "seed": 0
@@ -2862,7 +2862,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-878-7032/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -3387,7 +3387,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-069-1396/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -3408,7 +3408,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-001-063-4898/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -3429,7 +3429,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/270-004-437-5437/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -3450,7 +3450,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-931-7511/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -3471,7 +3471,7 @@
    "snap": false,
    "url": "https://komehyo.jp/product/230-000-814-7126/",
    "mkt": 450000,
-   "mktN": 9,
+   "mktN": 10,
    "comps": []
   },
   {
@@ -4327,7 +4327,6 @@
    "sq": "新入荷 Ｆ６",
    "store": "名古屋本館",
    "imgs": [
-    "https://img.komehyo.jp/contents/images/goods/14a/2700044768666_b.jpg",
     "https://img.komehyo.jp/contents/images/goods/44f/2700044768666s.jpg"
    ],
    "snap": false,
@@ -7409,6 +7408,30 @@
    "comps": []
   },
   {
+   "id": "e15457148371185",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "final",
+   "model": "ZE3000",
+   "desc": "ZE3000 ブラック",
+   "cond": "",
+   "jpy": 7800,
+   "kg": 0.5,
+   "sq": "ZE3000",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047818_3459839.jpg?v=1798538247&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047818_3459840.jpg?v=1798538247&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047818_3459841.jpg?v=1798538247&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047818_3459842.jpg?v=1798538247&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/819691",
+   "mkt": 11350,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "e9694858445041",
    "cat": "speakers",
    "src": "eearphone",
@@ -7814,6 +7837,30 @@
    "url": "https://www.e-earphone.jp/products/817219",
    "mkt": 40750,
    "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "e15311695839473",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "Apple",
+   "model": "MME73J/A",
+   "desc": "Airpods MME73J/A 3rd Generation",
+   "cond": "",
+   "jpy": 7140,
+   "kg": 0.5,
+   "sq": "MME73J/A",
+   "store": "日本橋",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1029470_3392797.jpg?v=1794993794&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1029470_3392798.jpg?v=1794993794&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1029470_3392799.jpg?v=1794993794&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1029470_3392800.jpg?v=1794993794&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/801660",
+   "mkt": 9020,
+   "mktN": 3,
    "comps": []
   },
   {
@@ -8289,30 +8336,6 @@
    "comps": []
   },
   {
-   "id": "e15460321624305",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "SENNHEISER",
-   "model": "MOMENTUM True Wireless",
-   "desc": "MOMENTUM True Wireless 4 ブラックコッパ―（Amazon限定カラー）",
-   "cond": "",
-   "jpy": 16300,
-   "kg": 0.5,
-   "sq": "MOMENTUM True Wireless",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459309.jpg?v=1798530429&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459310.jpg?v=1798530429&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459311.jpg?v=1798530429&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459312.jpg?v=1798530429&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/819759",
-   "mkt": 18400,
-   "mktN": 3,
-   "comps": []
-  },
-  {
    "id": "e15310436335857",
    "cat": "earphones",
    "src": "eearphone",
@@ -8357,7 +8380,7 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/819735",
    "mkt": 30900,
-   "mktN": 3,
+   "mktN": 4,
    "comps": []
   },
   {
@@ -8438,30 +8461,6 @@
    "url": "https://www.e-earphone.jp/products/819124",
    "mkt": 19900,
    "mktN": 3,
-   "comps": []
-  },
-  {
-   "id": "e15327323586801",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "Apple",
-   "model": "MME73J/A",
-   "desc": "Airpods MME73J/A 3rd Generation",
-   "cond": "",
-   "jpy": 9020,
-   "kg": 0.5,
-   "sq": "MME73J/A",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1031623_3402936.jpg?v=1795432798&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1031623_3402937.jpg?v=1795432798&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1031623_3402938.jpg?v=1795432798&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1031623_3402939.jpg?v=1795432798&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/803760",
-   "mkt": 10060,
-   "mktN": 2,
    "comps": []
   },
   {
@@ -8878,6 +8877,30 @@
    "url": "https://www.e-earphone.jp/products/749059",
    "mkt": 4930,
    "mktN": 5,
+   "comps": []
+  },
+  {
+   "id": "e15460321624305",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "SENNHEISER",
+   "model": "MOMENTUM True Wireless",
+   "desc": "MOMENTUM True Wireless 4 ブラックコッパ―（Amazon限定カラー）",
+   "cond": "",
+   "jpy": 16300,
+   "kg": 0.5,
+   "sq": "MOMENTUM True Wireless",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459309.jpg?v=1798530429&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459310.jpg?v=1798530429&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459311.jpg?v=1798530429&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047887_3459312.jpg?v=1798530429&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/819759",
+   "mkt": 17350,
+   "mktN": 2,
    "comps": []
   },
   {
@@ -9333,30 +9356,6 @@
    "url": "https://www.e-earphone.jp/products/811347",
    "mkt": 22100,
    "mktN": 4,
-   "comps": []
-  },
-  {
-   "id": "e15447825645809",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "Apple",
-   "model": "MKFT4J/A",
-   "desc": "AirPods 5 MKFT4J/A（ワイヤレス充電ケース付き）",
-   "cond": "",
-   "jpy": 21800,
-   "kg": 0.5,
-   "sq": "MKFT4J/A",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462200.jpg?v=1798625355&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462201.jpg?v=1798625355&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462202.jpg?v=1798625355&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462203.jpg?v=1798625355&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/818654",
-   "mkt": 22500,
-   "mktN": 3,
    "comps": []
   },
   {
@@ -9936,6 +9935,30 @@
    "comps": []
   },
   {
+   "id": "e15447825645809",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "Apple",
+   "model": "MKFT4J/A",
+   "desc": "AirPods 5 MKFT4J/A（ワイヤレス充電ケース付き）",
+   "cond": "",
+   "jpy": 21800,
+   "kg": 0.5,
+   "sq": "MKFT4J/A",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462200.jpg?v=1798625355&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462201.jpg?v=1798625355&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462202.jpg?v=1798625355&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046775_3462203.jpg?v=1798625355&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/818654",
+   "mkt": 22150,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "e15447538827505",
    "cat": "player",
    "src": "eearphone",
@@ -10062,30 +10085,6 @@
      "note": "Older post, used, warranty to Mar 2024"
     }
    ]
-  },
-  {
-   "id": "e15452325249265",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "JBL",
-   "model": "TOUR PRO 3",
-   "desc": "TOUR PRO 3 ラテ",
-   "cond": "",
-   "jpy": 15700,
-   "kg": 0.5,
-   "sq": "TOUR PRO 3",
-   "store": "日本橋",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046961_3462490.jpg?v=1798677930&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046961_3462491.jpg?v=1798677930&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046961_3462492.jpg?v=1798677930&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1046961_3462493.jpg?v=1798677930&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/818838",
-   "mkt": 15900,
-   "mktN": 2,
-   "comps": []
   },
   {
    "id": "e15333227528433",
@@ -10856,6 +10855,30 @@
    "comps": []
   },
   {
+   "id": "e9648439263473",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "INAIR",
+   "model": "M360bt",
+   "desc": "INAIR M360bt SV シルバー",
+   "cond": "",
+   "jpy": 5970,
+   "kg": 0.5,
+   "sq": "M360bt",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/975049_3103221.jpg?v=1782381080&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/975049_3103222.jpg?v=1782381080&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/975049_3103223.jpg?v=1782381080&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/975049_3103224.jpg?v=1782381080&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/748330",
+   "mkt": 5980,
+   "mktN": 2,
+   "comps": []
+  },
+  {
    "id": "e15389988421873",
    "cat": "speakers",
    "src": "eearphone",
@@ -10972,6 +10995,30 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/813179",
    "mkt": 50950,
+   "mktN": 2,
+   "comps": []
+  },
+  {
+   "id": "e9256668070129",
+   "cat": "player",
+   "src": "eearphone",
+   "brand": "SHANLING",
+   "model": "EA5",
+   "desc": "EA5 Plus",
+   "cond": "",
+   "jpy": 74800,
+   "kg": 0.4,
+   "sq": "EA5",
+   "store": "秋葉原",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/847490_2508581.jpg?v=1755922037&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/847490_2508582.jpg?v=1755922037&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/847490_2508583.jpg?v=1755922037&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/847490_2508584.jpg?v=1755922037&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/623177",
+   "mkt": 74850,
    "mktN": 2,
    "comps": []
   },
@@ -13587,7 +13634,7 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/818967",
    "mkt": 30900,
-   "mktN": 3,
+   "mktN": 4,
    "comps": []
   },
   {
@@ -13611,7 +13658,31 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/818603",
    "mkt": 30900,
-   "mktN": 3,
+   "mktN": 4,
+   "comps": []
+  },
+  {
+   "id": "e15456897630449",
+   "cat": "earphones",
+   "src": "eearphone",
+   "brand": "SONY",
+   "model": "WF-1000XM6",
+   "desc": "WF-1000XM6 BZ ブラック",
+   "cond": "",
+   "jpy": 30900,
+   "kg": 0.5,
+   "sq": "WF-1000XM6",
+   "store": "日本橋",
+   "imgs": [
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047735_3461150.jpg?v=1798612688&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047735_3461151.jpg?v=1798612688&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047735_3461152.jpg?v=1798612688&width=700",
+    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1047735_3461153.jpg?v=1798612688&width=700"
+   ],
+   "snap": false,
+   "url": "https://www.e-earphone.jp/products/819608",
+   "mkt": 30900,
+   "mktN": 4,
    "comps": []
   },
   {
@@ -13879,30 +13950,6 @@
    "comps": []
   },
   {
-   "id": "e15395147383025",
-   "cat": "player",
-   "src": "eearphone",
-   "brand": "SONY",
-   "model": "NW-ZX507",
-   "desc": "NW-ZX507 BM",
-   "cond": "",
-   "jpy": 28700,
-   "kg": 0.4,
-   "sq": "NW-ZX507",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041942_3454975.jpg?v=1798279269&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041942_3454978.jpg?v=1798279269&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041942_3454979.jpg?v=1798279269&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041942_3454981.jpg?v=1798279269&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/813893",
-   "mkt": 28700,
-   "mktN": 1,
-   "comps": []
-  },
-  {
    "id": "e15417424675057",
    "cat": "earphones",
    "src": "eearphone",
@@ -13995,30 +14042,6 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/819270",
    "mkt": 28400,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "e15355824734449",
-   "cat": "player",
-   "src": "eearphone",
-   "brand": "HiByMusic",
-   "model": "R4 - Silver",
-   "desc": "R4 - Silver",
-   "cond": "",
-   "jpy": 28300,
-   "kg": 0.4,
-   "sq": "R4 - Silver",
-   "store": "日本橋",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037724_3456168.jpg?v=1798364771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037724_3456169.jpg?v=1798364771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037724_3456170.jpg?v=1798364771&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1037724_3456171.jpg?v=1798364771&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/809705",
-   "mkt": 28300,
    "mktN": 1,
    "comps": []
   },
@@ -14571,30 +14594,6 @@
    "snap": false,
    "url": "https://www.e-earphone.jp/products/614442",
    "mkt": 24300,
-   "mktN": 1,
-   "comps": []
-  },
-  {
-   "id": "e15394570240241",
-   "cat": "earphones",
-   "src": "eearphone",
-   "brand": "SIVGA",
-   "model": "PHOENIX",
-   "desc": "PHOENIX",
-   "cond": "",
-   "jpy": 24000,
-   "kg": 0.5,
-   "sq": "PHOENIX",
-   "store": "秋葉原",
-   "imgs": [
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041851_3458068.jpg?v=1798450633&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041851_3458069.jpg?v=1798450633&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041851_3458070.jpg?v=1798450633&width=700",
-    "https://cdn.shopify.com/s/files/1/0700/2990/2065/files/1041851_3458071.jpg?v=1798450633&width=700"
-   ],
-   "snap": false,
-   "url": "https://www.e-earphone.jp/products/813804",
-   "mkt": 24000,
    "mktN": 1,
    "comps": []
   }
